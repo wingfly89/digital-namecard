@@ -35,7 +35,7 @@ body {
   background: var(--bg);
   background-attachment: fixed;
   color: var(--text);
-  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  font-family: "Noto Sans KR", "Pretendard","Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
   transition: color 0.3s;
 }
 
