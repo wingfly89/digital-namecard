@@ -96,6 +96,7 @@ svg .fill { fill: currentColor; stroke: none; }
   gap: 12px;
   text-align: left;
 }
+.contacts:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
 .contacts li { display: flex; align-items: center; gap: 12px; font-size: 15px; }
 .contacts svg { color: var(--accent); }
 .contacts a { color: var(--text); text-decoration: none; }
